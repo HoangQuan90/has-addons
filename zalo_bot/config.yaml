@@ -21,7 +21,7 @@ arch:
 # Image KHỞI ĐỘNG công khai, đa kiến trúc (amd64, aarch64, armv7, armhf), KHÔNG chứa mã máy chủ. Mã Zalo Bot nằm ở kho riêng TriTue2011/zalo_bot (thư mục server/):
 # lần chạy đầu add-on dùng github_token để tải mã về và lưu trong /data; sau đó token hết hạn thì VẪN CHẠY bản đã lưu (chỉ không cập nhật được).
 # Thẻ image (= version ở trên) do kho zalo_bot dựng; workflow auto-bump của kho này tự nâng version theo thẻ image công khai mới nhất.
-image: "ghcr.io/tritue2011/zalobot-loader"
+image: "ghcr.io/HoangQuan90/zalobot-loader"
 
 options:
   data_directory: "/config/zalo_bot"
