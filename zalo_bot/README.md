@@ -20,7 +20,7 @@ dùng lại image cũ — rồi khởi động lại add-on. Cookie đăng nhậ
 nằm trong `data_directory`, nên việc cập nhật **không** bắt quét lại mã QR nếu
 vẫn dùng cùng thư mục dữ liệu.
 
-Nếu dùng kèm tích hợp HACS, nên cập nhật luôn repo `TriTue2011/zalo_bot`
+Nếu dùng kèm tích hợp HACS, nên cập nhật luôn repo `HoangQuan90/zalo_bot`
 (**2026.8.23.4** trở lên) rồi khởi động lại Home Assistant. Hai phần được phát
 hành độc lập.
 
@@ -36,7 +36,7 @@ Add-on chạy một máy chủ Node.js (`zca-js`) giữ phiên đăng nhập **Z
 gửi/nhận tin, và đẩy sự kiện tới webhook.
 
 Nó **không** tự làm gì với Home Assistant. Muốn có entity và service trong HA
-thì cài thêm tích hợp `TriTue2011/zalo_bot` qua HACS; tích hợp đó gọi ngược lại
+thì cài thêm tích hợp `HoangQuan90/zalo_bot` qua HACS; tích hợp đó gọi ngược lại
 API của add-on này.
 
 Zalo **chỉ cho một kết nối trên mỗi tài khoản**. Đăng nhập cùng một tài khoản ở
@@ -48,7 +48,7 @@ log dòng `Another connection is opened, closing this one`. Nếu bạn dựng m
 
 `icon.png` (256×256) và `logo.png` (470×256) lấy nguyên từ
 `brands.home-assistant.io/zalo_bot/` — cùng bộ ảnh mà tích hợp HACS
-`TriTue2011/zalo_bot` đang dùng, nên add-on và tích hợp hiện cùng một biểu
+`HoangQuan90/zalo_bot` đang dùng, nên add-on và tích hợp hiện cùng một biểu
 tượng trong giao diện Home Assistant.
 
 Đổi biểu tượng thì thay hai tệp này trong thư mục add-on. Supervisor đọc chúng
